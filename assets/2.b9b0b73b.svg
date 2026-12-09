@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <!-- 郁金香：杯形三尖瓣，金黄 + 橙黄深浅两色，瓣纹 + 短茎叶 -->
+  <path d="M24 47 V30" stroke="#3E7A3A" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M24 40 Q16 38 13 32 Q19 33 24 37" fill="#5FA85A"/>
+  <path d="M24 42 Q32 40 35 34 Q29 35 24 39" fill="#4E9A48"/>
+  <g stroke="#C98A1B" stroke-width="0.7" stroke-opacity="0.6">
+    <path d="M24 5 Q30 8 31 16 Q31 24 24 28 Q17 24 17 16 Q18 8 24 5 Z" fill="#F0A92E"/>
+    <path d="M14 9 Q10 16 12 25 Q14 30 20 29 Q22 22 20 14 Q17 10 14 9 Z" fill="#F7C948"/>
+    <path d="M34 9 Q38 16 36 25 Q34 30 28 29 Q26 22 28 14 Q31 10 34 9 Z" fill="#F7C948"/>
+    <path d="M24 7 Q29 11 28 20 Q27 27 24 28 Q21 27 20 20 Q19 11 24 7 Z" fill="#F9DC7A"/>
+    <path d="M18 13 Q17 19 18 25" fill="none" stroke="#D9A441" stroke-width="0.9" stroke-linecap="round"/>
+    <path d="M24 12 Q24 19 24 26" fill="none" stroke="#D9A441" stroke-width="0.9" stroke-linecap="round"/>
+    <path d="M30 13 Q31 19 30 25" fill="none" stroke="#D9A441" stroke-width="0.9" stroke-linecap="round"/>
+  </g>
+</svg>

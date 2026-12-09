@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <!-- 薰衣草：穗状花串，深紫/中紫/浅紫三色小花苞，细茎 + 窄叶 -->
+  <path d="M24 47 V22" stroke="#3E7A3A" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M24 40 Q17 39 15 33 Q20 34 24 38" fill="#5FA85A"/>
+  <path d="M24 43 Q31 42 33 36 Q28 37 24 40" fill="#4E9A48"/>
+  <g stroke="#6B5B95" stroke-width="0.5" stroke-opacity="0.5">
+    <ellipse cx="24" cy="5" rx="3.4" ry="4.4" fill="#7A68A6"/>
+    <ellipse cx="18.5" cy="9.5" rx="3.2" ry="4" transform="rotate(-28 18.5 9.5)" fill="#8E7CC3"/>
+    <ellipse cx="29.5" cy="9.5" rx="3.2" ry="4" transform="rotate(28 29.5 9.5)" fill="#8E7CC3"/>
+    <ellipse cx="17" cy="15" rx="3.4" ry="4.2" transform="rotate(-22 17 15)" fill="#A99ABB"/>
+    <ellipse cx="24" cy="14" rx="3.4" ry="4.4" fill="#8E7CC3"/>
+    <ellipse cx="31" cy="15" rx="3.4" ry="4.2" transform="rotate(22 31 15)" fill="#A99ABB"/>
+    <ellipse cx="18.5" cy="20.5" rx="3.2" ry="4" transform="rotate(-18 18.5 20.5)" fill="#B7A6D6"/>
+    <ellipse cx="24" cy="20" rx="3.4" ry="4.2" fill="#A99ABB"/>
+    <ellipse cx="29.5" cy="20.5" rx="3.2" ry="4" transform="rotate(18 29.5 20.5)" fill="#B7A6D6"/>
+  </g>
+  <g fill="#5B4A8A">
+    <circle cx="24" cy="5" r="1"/><circle cx="18.5" cy="9.5" r="0.9"/><circle cx="29.5" cy="9.5" r="0.9"/>
+    <circle cx="17" cy="15" r="0.9"/><circle cx="24" cy="14" r="1"/><circle cx="31" cy="15" r="0.9"/>
+    <circle cx="24" cy="20" r="0.9"/>
+  </g>
+</svg>
